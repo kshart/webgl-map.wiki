@@ -1,1 +1,1 @@
-Структура базовая
+[Структура базовая](https://github.com/kshart/webgl-map/wiki/WebglMap)
